@@ -23,7 +23,16 @@
       "Bash(git clean*)",
       "Bash(rm -rf /*)",
       "Bash(rm -rf ~*)",
-      "Bash(rm -rf $HOME*)"
+      "Bash(rm -rf $HOME*)",
+      "Read(.env)",
+      "Read(.env.*)",
+      "Bash(git * --hard*)",
+      "Bash(git checkout -- *)",
+      "Bash(git stash drop *)",
+      "Bash(git restore *)",
+      "Bash(gh release *)",
+      "Bash(npm publish *)",
+      "Bash(npx electron-builder * --publish*)"
     ]
   }
 }

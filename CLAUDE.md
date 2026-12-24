@@ -7,7 +7,12 @@ audio files are never deleted.
 Stack: Electron, React 19, TypeScript, Vite, Zustand, wavesurfer.js, and a
 Python sidecar (pyrekordbox, SQLCipher, librosa).
 
-Ship policy: TODO(Cole)
+## Ship policy (default set 2026-12-24; Cole to edit)
+- Without asking: commit, push a branch, open a PR. Merge it once `npm run test:all`, the type check and `node scripts/smoke-browser.mjs` pass, for docs and tests only.
+- Ask first: merging a change to app code; anything that runs against the real Rekordbox library or `master.db`.
+- Never: publish a release or installer; force-push to `master`.
+- Deploys: nothing deploys from this repo.
+- Project status: inactive since 2026-12 (Cole). Do not start upkeep work here unasked.
 
 ## Commands
 
